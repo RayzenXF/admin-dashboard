@@ -1,0 +1,5 @@
+1. Зробити структуру сторінки, починаючи з header, sidebar, main, main right content
+2. Розташувати елементи в main через сітку
+3. Розташувати елементи в main right content через сітку
+4. Розташувати елементи в header через сітку/flexbox
+5. Розташувати елементи в sidebar через flexbox
