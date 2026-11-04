@@ -1,13 +1,14 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 .container {
     border: 1px solid red;
 
     display: grid;
-    grid-template-columns: 1fr 4fr;
+    grid-template-columns: 1fr 5fr;
     grid-template-rows: auto 1fr;
     height: 100vh;
 }
@@ -60,4 +61,34 @@
 
 .announcements, .trending {
     background: white;
+}
+
+/* ------ */
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.logo {
+    color: white;
+    display: flex;
+    margin-top: 10px;
+}
+
+.sidebar ul {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.nav-link {
+    display: block;
+    width: 100%;
+    text-align: left;
+
+    color: white;
+    text-decoration: none;
+    padding: 10px;
 }
