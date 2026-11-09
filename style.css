@@ -5,7 +5,7 @@
 }
 
 .container {
-    border: 1px solid red;
+    /* border: 1px solid red; */
 
     display: grid;
     grid-template-columns: 1fr 5fr;
@@ -36,8 +36,10 @@
     grid-template-columns: 3fr 1fr;
 }
 
+/* * === CARDS === */
+
 .cards-container {
-    border: 1px solid red;
+    /* border: 1px solid red; */
 
     grid-column: 1 / 2;
     display: grid;
@@ -50,7 +52,8 @@
 }
 
 .aside-container {
-    border: 1px solid red;
+    /* border: 1px solid red; */
+
     background-color: gray;
 
     grid-column: 2 / 3;
@@ -63,7 +66,7 @@
     background: white;
 }
 
-/* ------ */
+/* * === SIDEBAR ==== */
 
 .sidebar {
     display: flex;
@@ -92,3 +95,43 @@
     text-decoration: none;
     padding: 10px;
 }
+
+/* * === HEADER ==== */
+
+.header-top {
+    border: 1px solid red;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.header-bottom {
+    border: 1px solid red;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.greeting {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.header-button-container {
+    display: flex;
+    align-items: center;
+}
+
+/* .greeting-text {
+    display: flex;
+    flex-direction: column;
+} */
