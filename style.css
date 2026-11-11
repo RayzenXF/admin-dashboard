@@ -44,12 +44,24 @@
     grid-column: 1 / 2;
     display: grid;
     gap: 20px;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
 }
 
 .card {
     background-color: white;
+
+    display: grid;
+    grid-template-rows: 1fr auto;
 }
+
+.icon-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+/* === ASIDE === */
 
 .aside-container {
     /* border: 1px solid red; */
