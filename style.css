@@ -46,10 +46,12 @@
 
 .project-title {
     grid-column: 1 / 2;
+    padding-bottom: 5px;
 }
 
 .announcements-title {
     grid-column: 2 / 3;
+    padding-bottom: 5px;
 }
 
 /* * === CARDS === */
@@ -100,11 +102,28 @@
 
 .announcements, .trending {
     background: white;
+    border-radius: 5px;
 }
 
-/* .announcements-card, .trending-card {
-    background: white;
-} */
+.announcements-card {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 10px;
+}
+
+.announcement p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+}
+
+.trending-title {
+    padding-top: 20px;
+    padding-bottom: 5px;
+}
 
 /* * === SIDEBAR ==== */
 
