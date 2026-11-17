@@ -67,7 +67,14 @@
     background-color: white;
 
     display: grid;
+    min-height: 200px;
     grid-template-rows: 1fr auto;
+    border-left: 7px solid gold;
+    border-radius: 5px;
+}
+
+.text-container {
+    padding: 15px;
 }
 
 .icon-container {
@@ -75,6 +82,7 @@
     flex-direction: row;
     justify-content: flex-end;
     gap: 20px;
+    padding: 15px;
 }
 
 /* === ASIDE === */
