@@ -95,12 +95,12 @@
     background-color: gray;
 
     grid-column: 2 / 3;
-    display: grid;
-    grid-template-rows: auto auto 1fr;
-    /* gap: 50px; */
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
 }
 
-.announcements, .trending {
+.announcements-card, .trending-list {
     background: white;
     border-radius: 5px;
 }
@@ -120,9 +120,24 @@
     overflow: hidden;
 }
 
+/* === TRENDING === */
+
 .trending-title {
-    padding-top: 20px;
     padding-bottom: 5px;
+}
+
+.trending-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+}
+
+.trending-item {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 10px;
 }
 
 /* * === SIDEBAR ==== */
@@ -165,7 +180,7 @@
     justify-content: space-between;
 }
 
-.user-info {
+.current-user-info {
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -222,13 +237,20 @@
     padding: 5px;
 }
 
-.user-pfp {
+/* === Profile Picture === */
+
+.current-user-pfp {
+    background-color: black;
+}
+
+.trending-user-pfp {
     background-color: black;
 }
 
 .mini-pfp {
-    width: 35px;
-    height: 35px;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
     border-radius: 50px;
 }
 
