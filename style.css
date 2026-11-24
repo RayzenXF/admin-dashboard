@@ -144,6 +144,7 @@ sidebar {
     display: flex;
     flex-direction: column;
     gap: 40px;
+    padding-left: 10px;
 }
 
 .logo {
@@ -159,7 +160,10 @@ sidebar ul {
 }
 
 .nav-link {
-    display: block;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
     width: 100%;
     text-align: left;
 
@@ -263,4 +267,25 @@ sidebar ul {
 
 .announcement p, .trending-item p, .card p {
     color: var(--muted-text);
+}
+
+.logo-title {
+    margin-right: 10px;
+}
+
+/* * === SVG ICONS === */
+
+svg {
+    fill: currentColor;
+    flex-shrink: 0;
+}
+
+.logo svg {
+    width: 60px;
+    height: 40px;
+}
+
+.nav-link svg, .search svg, .header-top svg, .card svg {
+    width: 24px;
+    height: 24px;
 }
