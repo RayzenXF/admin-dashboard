@@ -1,3 +1,11 @@
+:root {
+    --header-background-clr: #f8f9fa;
+    --main-background-clr: #dee2e6;
+    --accent-clr: #036666;
+    --muted-text: #495057;
+}
+/* ffbc42, 036666, 023e8a */
+
 * {
     margin: 0;
     padding: 0;
@@ -5,8 +13,6 @@
 }
 
 .container {
-    /* border: 1px solid red; */
-
     display: grid;
     grid-template-columns: 1fr 5fr;
     grid-template-rows: auto 1fr;
@@ -14,13 +20,13 @@
 }
 
 sidebar {
-    background-color: rgb(0, 132, 255);
+    background-color: var(--accent-clr);
     grid-column: 1 / 2;
     grid-row: 1 / 3;
 }
 
 header {
-    background-color: snow;
+    background-color: var(--header-background-clr);
     grid-column: 2 / 3;
     grid-row: 1 / 2;
 
@@ -31,9 +37,7 @@ header {
 }
 
 main {
-    /* border: 1px solid red; */
-    background-color: gray;
-
+    background-color: var(--main-background-clr);
     padding: 30px 20px;
     column-gap: 20px;
     grid-column: 2 / 3;
@@ -57,8 +61,6 @@ main {
 /* * === CARDS === */
 
 .cards-container {
-    /* border: 1px solid red; */
-
     grid-column: 1 / 2;
     display: grid;
     gap: 20px;
@@ -67,16 +69,15 @@ main {
 
 .card {
     background-color: white;
-
     display: grid;
     min-height: 200px;
     grid-template-rows: 1fr auto;
-    border-left: 7px solid gold;
+    border-left: 7px solid #023e8a;
     border-radius: 5px;
 }
 
 .text-container {
-    padding: 15px;
+    padding: 20px;
 }
 
 .icon-container {
@@ -84,16 +85,13 @@ main {
     flex-direction: row;
     justify-content: flex-end;
     gap: 20px;
-    padding: 15px;
+    padding: 20px;
 }
 
 /* === ASIDE === */
 
 .aside-container {
-    /* border: 1px solid red; */
-
-    background-color: gray;
-
+    background-color: var(--main-background-clr);
     grid-column: 2 / 3;
     display: flex;
     flex-direction: column;
@@ -173,8 +171,6 @@ sidebar ul {
 /* * === HEADER ==== */
 
 .header-top {
-    /* border: 1px solid red; */
-
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -189,8 +185,6 @@ sidebar ul {
 }
 
 .header-bottom {
-    /* border: 1px solid red; */
-
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -215,7 +209,7 @@ sidebar ul {
     min-width: 100px;
     border: none;
     border-radius: 20px;
-    background-color: blue;
+    background-color: var(--accent-clr);
     color: white;
     font-weight: bold;
 }
@@ -229,7 +223,6 @@ sidebar ul {
 
 .search input {
     flex-grow: 1;
-    /* min-width: 100px */
     background-color: #ced4da;
     border: none;
     border-radius: 20px;
@@ -265,3 +258,9 @@ sidebar ul {
     display: flex;
     flex-direction: column;
 } */
+
+/* * === TEXT === */
+
+.announcement p, .trending-item p, .card p {
+    color: var(--muted-text);
+}
