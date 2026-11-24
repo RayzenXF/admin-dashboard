@@ -142,7 +142,7 @@ main {
 
 /* * === SIDEBAR ==== */
 
-.sidebar {
+sidebar {
     display: flex;
     flex-direction: column;
     gap: 40px;
@@ -154,7 +154,7 @@ main {
     margin-top: 10px;
 }
 
-.sidebar ul {
+sidebar ul {
     display: flex;
     flex-direction: column;
     gap: 5px;
