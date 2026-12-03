@@ -315,11 +315,6 @@ main {
     border-radius: 50px;
 }
 
-/* .greeting-text {
-    display: flex;
-    flex-direction: column;
-} */
-
 /* * === TEXT === */
 
 .announcement p, .trending-item p, .card p {
