@@ -145,7 +145,7 @@ main {
 .trending-list {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 15px;
     padding: 30px;
 }
 
@@ -153,7 +153,11 @@ main {
     display: flex;
     justify-content: start;
     align-items: center;
-    gap: 10px;
+    gap: 15px;
+}
+
+.trending-user-info h4 {
+    font-weight: 500;
 }
 
 /* * === SIDEBAR ==== */
@@ -225,7 +229,7 @@ main {
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 15px;
 }
 
 .header-button-container {
