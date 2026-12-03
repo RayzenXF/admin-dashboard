@@ -3,13 +3,24 @@
     --main-background-clr: #dee2e6;
     --accent-clr: #036666;
     --muted-text: #495057;
+    --main-font: 'Roboto', sans-serif;
 }
-/* ffbc42, 036666, 023e8a */
+
+/* #ffbc42, #036666, #023e8a */
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+body {
+    font-family: var(--main-font);
+    font-weight: 400;
+}
+
+button, input {
+    font-family: inherit;
 }
 
 .container {
