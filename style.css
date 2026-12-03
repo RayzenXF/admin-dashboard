@@ -5,6 +5,7 @@
     --muted-text: #6c757d;
     --hover-accent-clr: #469d89;
     --main-font: 'Roboto', sans-serif;
+    --shadow-clr: #adb5bd;
 }
 
 /* #ffbc42, #036666, #023e8a, #6c757d, #469d89 */
@@ -35,6 +36,7 @@ button, input {
     background-color: var(--accent-clr);
     grid-column: 1 / 2;
     grid-row: 1 / 3;
+    z-index: 2;
 }
 
 header {
@@ -46,6 +48,8 @@ header {
     flex-direction: column;
     gap: 20px;
     padding: 10px 50px;
+    z-index: 1;
+    box-shadow: 0 2px 5px 0 var(--shadow-clr);
 }
 
 main {
@@ -86,6 +90,7 @@ main {
     grid-template-rows: 1fr auto;
     border-left: 7px solid #023e8a;
     border-radius: 5px;
+    box-shadow: 5px 5px 10px -5px var(--shadow-clr);
 }
 
 .text-container {
@@ -113,6 +118,7 @@ main {
 .announcements-card, .trending-list {
     background: white;
     border-radius: 5px;
+    box-shadow: 5px 5px 10px -5px var(--shadow-clr);
 }
 
 .announcements-card {
