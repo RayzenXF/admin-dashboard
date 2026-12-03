@@ -305,6 +305,7 @@ main {
 svg {
     fill: currentColor;
     flex-shrink: 0;
+    transition: 0.2s;
 }
 
 .logo svg {
@@ -312,7 +313,12 @@ svg {
     height: 40px;
 }
 
-.nav-link svg, .search svg, .header-top svg, .card svg {
+.nav-link svg, .header-top svg, .card svg {
     width: 24px;
     height: 24px;
+}
+
+.header-top svg:hover, .card svg:hover {
+    cursor: pointer;
+    fill: var(--hover-accent-clr);
 }
