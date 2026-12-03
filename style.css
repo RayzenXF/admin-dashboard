@@ -66,12 +66,12 @@ main {
 
 .project-title {
     grid-column: 1 / 2;
-    padding-bottom: 5px;
+    padding-bottom: 10px;
 }
 
 .announcements-title {
     grid-column: 2 / 3;
-    padding-bottom: 5px;
+    padding-bottom: 10px;
 }
 
 /* * === CARDS === */
@@ -139,7 +139,7 @@ main {
 /* === TRENDING === */
 
 .trending-title {
-    padding-bottom: 5px;
+    padding-bottom: 10px;
 }
 
 .trending-list {
