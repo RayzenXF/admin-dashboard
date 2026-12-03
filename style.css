@@ -3,10 +3,11 @@
     --main-background-clr: #dee2e6;
     --accent-clr: #036666;
     --muted-text: #495057;
+    --hover-accent-clr: #469d89;
     --main-font: 'Roboto', sans-serif;
 }
 
-/* #ffbc42, #036666, #023e8a */
+/* #ffbc42, #036666, #023e8a, #6c757d, #469d89 */
 
 * {
     margin: 0;
@@ -155,7 +156,7 @@ main {
     display: flex;
     flex-direction: column;
     gap: 40px;
-    padding-left: 10px;
+    /* padding-left: 10px; */
 }
 
 .logo {
@@ -175,12 +176,17 @@ main {
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    width: 100%;
     text-align: left;
 
     color: white;
     text-decoration: none;
-    padding: 10px;
+    padding: 10px 0 10px 20px;
+    transition: 0.2s;
+}
+
+.nav-link:hover {
+    cursor: pointer;
+    background-color: var(--hover-accent-clr);
 }
 
 /* * === HEADER ==== */
@@ -227,6 +233,13 @@ main {
     background-color: var(--accent-clr);
     color: white;
     font-weight: bold;
+    letter-spacing: 1.1px;
+    transition: 0.2s;  
+}
+
+.header-button:hover {
+    cursor: pointer;
+    background-color: var(--hover-accent-clr);
 }
 
 .search {
