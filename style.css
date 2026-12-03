@@ -270,23 +270,43 @@ main {
 /* === Profile Picture === */
 
 .current-user-pfp {
-    background-color: black;
+    background-image: url(images/pfps/current-user-pfp.jpg);
+    background-size: cover;
+    background-position: center;
 }
 
 .trending-user-pfp {
-    background-color: black;
+    /* background-color: black; */
+    background-size: cover;
+    background-position: center;
+}
+
+#user-1 {
+    background-image: url(images/pfps/rayzenxf-pfp.jpg);
+}
+
+#user-2 {
+    background-image: url(images/pfps/letter-l-pfp.png);
+}
+
+#user-3 {
+    background-image: url(images/pfps/letter-d-pfp.png);
+}
+
+#user-4 {
+    background-image: url(images/pfps/popstar-apps-pfp.jpg);
 }
 
 .mini-pfp {
-    width: 40px;
-    height: 40px;
+    width: 50px;
+    height: 50px;
     flex-shrink: 0;
     border-radius: 50px;
 }
 
 .big-pfp {
-    width: 65px;
-    height: 65px;
+    width: 75px;
+    height: 75px;
     flex-shrink: 0;
     border-radius: 50px;
 }
