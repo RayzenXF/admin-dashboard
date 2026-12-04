@@ -272,7 +272,7 @@ main {
     padding: 5px;
 }
 
-/* === Profile Picture === */
+/* * === Profile Picture === */
 
 .current-user-pfp {
     background-image: url(images/pfps/current-user-pfp.jpg);
@@ -344,17 +344,30 @@ svg {
     height: 24px;
 }
 
-.header-top svg:hover, .card svg:hover {
+.icon-button {
+    background-color: white;
+    border: none;
     cursor: pointer;
-    fill: var(--hover-accent-clr);
+}
+
+.icon-button:hover {
+    color: var(--hover-accent-clr);
+}
+
+.header-icon {
+    background-color: var(--header-background-clr);
 }
 
 /* * === FOCUS EFFECTS === */
 
-.header-button:focus {
+.icon-button:focus-visible {
+    color: var(--hover-accent-clr);
+}
+
+.header-button:focus-visible {
     background-color: var(--hover-accent-clr);
 }
 
-.nav-link:focus {
+.nav-link:focus-visible {
     background-color: var(--hover-accent-clr);
 }
