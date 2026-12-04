@@ -97,6 +97,10 @@ main {
     padding: 20px;
 }
 
+.text-container h3 {
+    padding-bottom: 5px;
+}
+
 .icon-container {
     display: flex;
     flex-direction: row;
@@ -126,6 +130,10 @@ main {
     flex-direction: column;
     padding: 30px;
     gap: 10px;
+}
+
+.announcement h3 {
+    padding-bottom: 5px;
 }
 
 .announcement p {
