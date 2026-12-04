@@ -208,6 +208,7 @@ main {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    align-items: center;
 }
 
 .current-user-info {
@@ -346,4 +347,14 @@ svg {
 .header-top svg:hover, .card svg:hover {
     cursor: pointer;
     fill: var(--hover-accent-clr);
+}
+
+/* * === FOCUS EFFECTS === */
+
+.header-button:focus {
+    background-color: var(--hover-accent-clr);
+}
+
+.nav-link:focus {
+    background-color: var(--hover-accent-clr);
 }
